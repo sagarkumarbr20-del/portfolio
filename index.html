@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main" id="home">
+        <div class="navbar">
+            <img src="logo.png" class="logo" height="150PX" width="150PXS">
+
+            <ul>
+                <li><a href="#index">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#projects">MY WORKS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+        <div class="info">
+            <h3>Hi,I'm <span>Sagar</span></h3>
+            <h1><span>A</span>spiring <span>J</span>ava <span>F</span>ull <span>S</span>tack <span>D</span>eveloper</h1>
+            <h3>Passionate about coding,web development,and <br>building user-friendly applications.
+                <br>Always eager to learn new technologies <br>and improve my skills.
+            </h3>
+            <a href="#">Hire Me</a>
+        </div>
+        <div class="image">
+            <img src="boy.png" class="boy">
+        </div>
+        <div class="icons">
+            <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+    </div>
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+<!--About page-->
+    <section class="about" id="about">
+        <h1>About Me</h1>
+
+        <div class="about-content">
+
+            <img src="boy.png" class="about-photo">
+
+            <div class="about-text">
+                <h2>I'm Sagar Kumar</h2>
+
+                <h3>Aspiring Java Full Stack Developer</h3>
+
+                <p>
+                    I am a passionate student with a strong
+                    interest in software development.
+                    Currently, I am learning Java, HTML,
+                    CSS, MySQL, JDBC, Servlet and JSP.
+                </p>
+
+                <p>
+                    I enjoy solving programming problems
+                    and developing web applications.
+                    My goal is to become a skilled
+                    Full Stack Developer.
+                </p>
+
+                <a href="#home">Back to Home</a>
+            </div>
+
+        </div>
+    </section>
+<!--Skiils page-->
+    <section class="skills" id="skills">
+
+        <h1>My Technical Skills</h1>
+
+        <p>Technologies I am learning and working with</p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h2>Java</h2>
+                <p>Programming and Problem Solving</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>HTML</h2>
+                <p>Website Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>CSS</h2>
+                <p>Web Designing and Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>MySQL</h2>
+                <p>Database Management</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>JDBC</h2>
+                <p>Database Connectivity</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>Servlet</h2>
+                <p>Backend Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>JSP</h2>
+                <p>Dynamic Web Pages</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>OOPs</h2>
+                <p>Object Oriented Programming</p>
+            </div>
+
+        </div>
+
+        <a href="#home" class="back-btn">
+            Back to Home
+        </a>
+
+    </section>
+
+<!--My Work page-->   
+<section class="projects" id="projects">
+
+        <h1>My Projects</h1>
+        <p>Learning, Coding and Building</p>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h2>Student Registration System</h2>
+                <p>A web application for managing
+                   student registration and records.</p>
+                <h4>Java, JDBC, MySQL, Servlet, JSP</h4>
+                <span>In Progress</span>
+            </div>
+
+            <div class="project-card">
+                <h2>Personal Portfolio Website</h2>
+                <p>A personal website showcasing my
+                   skills, projects and introduction.</p>
+                <h4>HTML, CSS</h4>
+                <span>In Progress</span>
+            </div>
+
+            <div class="project-card">
+                <h2>Java Calculator</h2>
+                <p>A simple calculator that performs
+                   basic arithmetic operations.</p>
+                <h4>Core Java, Scanner, Switch Case</h4>
+                <span>Practice Project</span>
+            </div>
+
+            <div class="project-card">
+                <h2>Coming Soon</h2>
+                <p>Currently learning and working
+                   on new projects.</p>
+                <h4>Stay Tuned!</h4>
+                <span>Future Projects</span>
+            </div>
+
+        </div>
+
+        <a href="#home" class="back-btn">
+            Back to Home
+        </a>
+
+    </section> 
+
+<!--Contact page-->     
+<section class="contact" id="contact">
+
+        <h1>Contact Me</h1>
+
+        <p>Let's connect and build something amazing!</p>
+
+        <div class="contact-container">
+
+            <h2>Send Me a Message</h2>
+
+            <form class="contact-form">
+
+                <input type="text" name="name"
+                       placeholder="Your Name" required>
+
+                <input type="email" name="email"
+                       placeholder="Your Email" required>
+
+                <input type="text" name="subject"
+                       placeholder="Subject" required>
+
+                <textarea name="message" rows="5"
+                          placeholder="Your Message"
+                          required></textarea>
+
+                <button type="button">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="#home" class="back-btn">
+            Back to Home
+        </a>
+
+    </section>
+</body>
+</html>

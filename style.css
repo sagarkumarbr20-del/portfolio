@@ -94,16 +94,31 @@ ul li a:hover{
 .image:hover img{
     left: 55%;
 }
+.icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    margin: 20px auto;
+}
 .icons a{
+    display: inline;
+    align-items: center;
+    justify-content: center;
     text-decoration: none;
     color: #000;
 }
 .icons ion-icon{
-    margin-left: 7%;
+   /*margin-left: 7%;
     color: #000;
     margin-right: -60px;
     font-size: 40px;
-    transition: .4s ease;
+    transition: .4s ease;*/
+    font-size: 35px;
+    margin: 0;
+    color: #000;
+    transition: 0.4s ease;
 }
 .icons ion-icon:hover{
     color: rgb(59,174,209);

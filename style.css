@@ -466,14 +466,17 @@ ul li a:hover{
 .section-heading h2 {
     font-size: 35px;
     margin-bottom: 10px;
+    font-family: sans-serif;
 }
 
 .section-heading span {
     color: #174a91;
+    font-family: sans-serif; 
 }
 
 .section-heading p {
     color: #000;
+    font-family: sans-serif; 
 }
 
 .education-container,
@@ -487,6 +490,7 @@ ul li a:hover{
     font-size: 25px;
     color: #174a91;
     margin-bottom: 25px;
+    font-family: sans-serif;
 }
 
 .education-card {
@@ -495,6 +499,7 @@ ul li a:hover{
     padding: 22px;
     margin-bottom: 20px;
     border-radius: 8px;
+    font-family: sans-serif;
 }
 
 .education-card .year {
@@ -524,6 +529,7 @@ ul li a:hover{
     border-radius: 12px;
     text-align: center;
     transition: 0.3s;
+    font-family: sans-serif;
 }
 
 .certificate-card:hover {

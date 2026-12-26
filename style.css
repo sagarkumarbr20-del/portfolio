@@ -463,8 +463,8 @@ ul li a:hover{
     margin-bottom: 50px;
 }
 
-.section-heading h2 {
-    font-size: 35px;
+.section-heading h1 {
+    font-size: 45px;
     margin-bottom: 10px;
     font-family: sans-serif;
 }

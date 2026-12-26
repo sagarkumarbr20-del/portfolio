@@ -552,7 +552,7 @@ ul li a:hover{
 }
 
 .certificate-card a:hover {
-    background: #174a91;
+    background: #000;
 }
 
 @media (max-width: 768px) {

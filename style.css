@@ -61,7 +61,7 @@ ul li a:hover{
     line-height: 24px;
 }
 .info span{
-    color: rgb(230,104,59);
+    color: #174a91;
 }
 .info a{
     text-decoration: none;
@@ -123,6 +123,7 @@ ul li a:hover{
 .icons ion-icon:hover{
     color: rgb(59,174,209);
 }
+/*About Pages*/
 .about {
     min-height: 100vh;
     background: url("bg.jpeg") center/cover;
@@ -184,6 +185,7 @@ ul li a:hover{
 .about-text a:hover {
     background: black;
 }
+/*Skills Pages*/
 .skills {
     min-height: 100vh;
     background: url("bg.jpeg") center/cover;
@@ -248,6 +250,7 @@ ul li a:hover{
 .back-btn:hover {
     background: black;
 }
+/*My Works Pages*/
 .projects {
     min-height: 100vh;
     background: url("bg.jpeg") center/cover;
@@ -312,6 +315,7 @@ ul li a:hover{
 .project-card:hover p {
     color: white;
 }
+/*Contact Pages*/
 .contact {
     min-height: 100vh;
     background: url("bg.jpeg") center/cover;

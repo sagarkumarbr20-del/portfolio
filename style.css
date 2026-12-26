@@ -447,3 +447,124 @@ ul li a:hover{
         font-size: 12px;
     }
 }
+/*Education Pages*/
+.education-section {
+    padding: 80px 8%;
+    background: url(bg.jpeg);
+    color: #174a91;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-heading span {
+    color: #174a91;
+}
+
+.section-heading p {
+    color: #000;
+}
+
+.education-container,
+.certificates-container {
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.education-container h3,
+.certificates-container h3 {
+    font-size: 25px;
+    color: #174a91;
+    margin-bottom: 25px;
+}
+
+.education-card {
+    background: #fff;
+    border-left: 4px solid #174a91;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.education-card .year {
+    color: #174a91;
+    font-size: 14px;
+}
+
+.education-card h4 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.education-card p {
+    color: #000;
+}
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.certificate-card {
+    background: #fff;
+    padding: 25px;
+    border: 1px solid #fff;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-7px);
+    border-color: #174a91;
+}
+
+.pdf-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.certificate-card h4 {
+    margin-bottom: 10px;
+}
+
+.certificate-card p {
+    color: #000 ;
+    margin-bottom: 20px;
+}
+
+.certificate-card a {
+    display: inline-block;
+    background: #174a91;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.certificate-card a:hover {
+    background: #174a91;
+}
+
+@media (max-width: 768px) {
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .education-section {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+}
